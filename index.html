@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>4-Section Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+    }
+
+    .section {
+      display: none;
+      margin-bottom: 30px;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    button {
+      margin-top: 10px;
+    }
+
+    #qr {
+      display: none;
+      text-align: center;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Complete the Quiz!</h1>
+
+  <!-- Section 1 -->
+  <div class="section active" id="section-0">
+    <h2>Section 1</h2>
+    <p>What day did we get together?</p>
+    <input type="text" id="q0">
+    <button onclick="checkAnswer(0, '9 july 2023')">Submit</button>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="section" id="section-1">
+    <h2>Section 2</h2>
+    <p>How many weddings are you going to get??</p>
+    <input type="text" id="q1">
+    <button onclick="checkAnswer(1, '2')">Submit</button>
+  </div>
+
+  <!-- Section 3 -->
+  <div class="section" id="section-2">
+    <h2>Section 3</h2>
+    <p>Where am I going to take you on holiday one day?</p>
+    <input type="text" id="q2">
+    <button onclick="checkAnswer(2, 'dubai')">Submit</button>
+  </div>
+
+  <!-- Section 4 -->
+  <div class="section" id="section-3">
+    <h2>Section 4</h2>
+    <p>How long are we going to last?</p>
+    <input type="text" id="q3">
+    <button onclick="checkAnswer(3, 'forever')">Submit</button>
+  </div>
+
+  <!-- QR Code -->
+  <div id="qr">
+    <h2>You did it my baby well done! Go to this link for a game!</h2>
+    <img src="qr.png" alt="https://mywordle.strivemath.com/?word=ezfypcki">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
